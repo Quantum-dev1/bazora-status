@@ -1,5 +1,13 @@
 # bazora-status
 
+> **Не используется с 17.12.2026.** Бот из `TELEGRAM_BOT_TOKEN` удалён (в группе
+> «Bazora Status» он «Удалённый аккаунт»), workflow выключен GitHub'ом 19.10.2026
+> за 60 дней без коммитов, Actions организации с 14.12.2026 не запускаются.
+> Та же проверка теперь в мосту чатов на сервере парсера:
+> `Bazora-Backend/chat_workers/bridge/status_monitor.py` (PR #284), шлёт бот
+> @bazoraai — группа подписывается, когда бота в неё добавляют.
+
+
 Внешний мониторинг статуса сайта **[bazora.ru](https://bazora.ru/)** → уведомления в Telegram.
 
 Работает независимо от самого сервера: [GitHub Actions](.github/workflows/monitor.yml)
